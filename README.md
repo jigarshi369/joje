@@ -26,7 +26,7 @@ fvjsdfvsnoivcnosdvctyffi8jyffg
 vbldfkvmolsdfjvolsndovtgg
 kfbvklsdnvopispdfvfbhv
 fvsrthjastnjasrtyujqarjnhyiu7kl
-ggiuy
+gg
 kolaaa
 100tik
 cftgbbbbbbbbbbbnjikk
